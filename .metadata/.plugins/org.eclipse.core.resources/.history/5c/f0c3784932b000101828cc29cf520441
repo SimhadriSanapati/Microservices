@@ -1,0 +1,15 @@
+package com.sathya.microservices.feinClient;
+
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
+
+import com.sathya.CurrencyExchnage.model.CurrencyExchange;
+
+public interface FeignClient {
+	   @GetMapping("/from/{from}/to/{to}")
+	    public ResponseEntity<CurrencyExchange> getCurrencyExchange(@PathVariable("from") String from,
+	                                                                @PathVariable("to") String to) {
+
+	   
+}

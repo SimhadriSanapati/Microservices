@@ -1,0 +1,16 @@
+1761115631388	Rename type 'CurrencyRequest'
+1761138621089	Delete element
+1761138626671	Delete element
+1761140386702	Delete element
+1761151629363	Rename type 'CurrencyrequestService'
+1761157377725	Rename type 'CurrencyRequestRepository'
+1761157861630	Rename type 'CurrencyRequestController'
+1761157891791	Rename type 'CurrencyRequestService'
+1761213929957	Copy compilation unit
+1761232647655	Rename type 'FienClient'
+1761237586132	Delete element
+1761237923830	Delete element
+1761238223453	Rename compilation unit 'FeinClient.java'
+1761239622308	Delete element
+1761239654665	Rename type 'FeignClient'
+1761295833598	Delete element

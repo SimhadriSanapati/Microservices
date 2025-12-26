@@ -1,0 +1,20 @@
+package com.sathya.microservices.controller;
+
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.sathya.microservices.model.CurrencyRequest;
+
+@RestController
+public class CurrencyRequestController {
+	
+	@PostMapping("api/v1/conversion/finalamount")
+	
+	public ResponseEntity<CurrencyRequest> currencyCovert(@RequestBody CurrencyRequest ) {
+		
+		
+	}
+
+}

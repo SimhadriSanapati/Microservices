@@ -1,0 +1,7 @@
+TRUNCATE TABLE currency_exchange;
+
+insert into currency_exchange value (1001,65,'USD','INR');
+insert into currency_exchange value (1002,75,'ASD','INR');
+insert into currency_exchange value (1003,85,'EUR','INR');
+insert into currency_exchange value (1004,95,'YEN','INR');
+insert into currency_exchange value (1005,105,'105','INR');

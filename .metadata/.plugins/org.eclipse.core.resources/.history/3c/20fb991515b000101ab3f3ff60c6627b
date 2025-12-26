@@ -1,0 +1,13 @@
+package com.sathya.CurrencyExchnage.repository;
+
+import java.util.Optional;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.sathya.microservices.model.CurrencyExchange;
+
+public interface CurrencyExchangeRepository extends JpaRepository<com.sathya.CurrencyExchnage.model.CurrencyExchange, Long> {
+	
+	public Optional<CurrencyExchange>findByFromCurrencyAndToCurrency(String fromCurrency, String toCurrency);
+
+}

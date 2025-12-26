@@ -1,0 +1,3 @@
+spring.application.name=Eureka_service
+
+server.port=8761

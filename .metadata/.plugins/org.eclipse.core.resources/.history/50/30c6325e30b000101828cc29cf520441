@@ -1,0 +1,5 @@
+package com.sathya.microservices.feinClient;
+
+public interface FeinClient {
+
+}

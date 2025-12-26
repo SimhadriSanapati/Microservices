@@ -1,0 +1,5 @@
+package com.sathya.microservices;
+
+public class FienClient {
+
+}

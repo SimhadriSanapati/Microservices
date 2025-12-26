@@ -1,0 +1,13 @@
+package com.sathya.microservices;
+
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.RequestBody;
+
+import com.sathya.microservices.model.CurrencyRequest;
+import com.sathya.microservices.model.CurrencyResponse;
+
+public interface FienClient {
+public default CurrencyResponse convertCurrency(@RequestBody CurrencyRequest currencyRequest) {
+
+
+}}

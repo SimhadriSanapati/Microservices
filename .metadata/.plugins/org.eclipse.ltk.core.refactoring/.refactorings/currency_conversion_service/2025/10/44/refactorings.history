@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;com.sathya.microservices.WebClient&apos; to &apos;WebClientConfig&apos;&#x0D;&#x0A;- Original project: &apos;currency_conversion_service&apos;&#x0D;&#x0A;- Original element: &apos;com.sathya.microservices.WebClient&apos;&#x0D;&#x0A;- Renamed element: &apos;com.sathya.microservices.WebClientConfig&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;WebClient&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.sathya.microservices{WebClient.java[WebClient" matchStrategy="1" name="WebClientConfig" qualified="false" references="true" similarDeclarations="false" stamp="1761462176478" textual="false" version="1.0"/>
+</session>

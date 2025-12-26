@@ -1,0 +1,14 @@
+package com.sathya.CurrencyExchnage;
+
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.PathVariable;
+
+import com.sathya.CurrencyExchnage.model.CurrencyExchange;
+
+public class FeinClient {
+	 public CurrencyExchange getCurrencyExchange(@PathVariable("from") String from,
+             @PathVariable("to") String to) {
+
+
+	 }
+	 }

@@ -1,0 +1,16 @@
+package com.sathya.microservices;
+
+import org.springframework.cloud.client.loadbalancer.LoadBalanced;
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+
+@Configuration
+
+public class WebClient {
+	 @Bean
+	   @LoadBalanced
+ public WebClient.Builder webClientBuilder() {
+	        return WebClient.builder();
+    }
+
+}

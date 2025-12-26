@@ -1,0 +1,21 @@
+spring.application.name=Api-GateWay
+
+server.port=7777
+#eureka configaration 
+eureka.client.service-url.defaultZone=http://localhost:8761/eureka
+eureka.client.register-with-eureka=true
+eureka.client.fetch-registry=true
+#service-1 routing Configuration
+spring.cloud.gateway.routes[0].id=currency-conversion-service
+spring.cloud.gateway.routes[0].uri=lb://currency_conversion_service
+spring.cloud.gateway.routes[0].predicates[0]=Path=/api/v1/conversion/**
+#service-1 routing Configuration
+
+spring.cloud.gateway.routes[1].id=currency-exchange-service
+spring.cloud.gateway.routes[1].uri=lb://currency-exchange-service
+spring.cloud.gateway.routes[1].predicates[0]=Path=/api/v1/from{from}/to/{to}
+
+spring.cloud.gateway.discovery.locator.enabled=true
+spring.cloud.gateway.discovery.locator.lower-case-service-id=true
+
+

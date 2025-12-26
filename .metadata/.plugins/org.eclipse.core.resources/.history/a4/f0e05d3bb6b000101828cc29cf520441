@@ -1,0 +1,5 @@
+package com.sathya.microservices.service.fiegnClient;
+
+public interface FeignClientCode {
+
+}
